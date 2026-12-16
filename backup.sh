@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Backup started from main branch"
+echo "Backup started successfully"
